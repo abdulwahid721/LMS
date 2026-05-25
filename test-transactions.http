@@ -1,0 +1,23 @@
+### 1. Create a transfer request (citizen token)
+POST http://localhost:5000/api/transactions
+Authorization: Bearer YOUR_CITIZEN_TOKEN_HERE
+Content-Type: application/json
+
+{
+  "parcel_id": "a9aca60b-155a-4c7e-875c-ff92f84cd01a",
+  "to_owner_id": "251d98bc-ea52-4c89-9de8-7b81ce5d3dbb",
+  "transaction_type": "sale",
+  "document_url": "https://example.com/deed.pdf"
+}
+
+### 2. Approve transfer (admin/officer token)
+PUT http://localhost:5000/api/transactions/982cf460-8a49-4dd6-9b05-9f3d972b69e1/approve
+Authorization: Bearer YOUR_ADMIN_TOKEN_HERE
+
+### 3. Get transactions for a parcel
+GET http://localhost:5000/api/transactions/parcel/a9aca60b-155a-4c7e-875c-ff92f84cd01a
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### 4. View audit logs (admin only)
+GET http://localhost:5000/api/audit-logs?limit=10
+Authorization: Bearer YOUR_ADMIN_TOKEN_HERE

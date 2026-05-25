@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cis-blue: #2557a7;
+  --color-cis-blue-hover: #1e4585;
+  --color-cis-bg: #f3f4f6;
+  --color-cis-sidebar: #ffffff;
+  --color-cis-badge-dark: #2d3748;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-cis-bg)] text-slate-800 font-sans antialiased;
+  }
+}
+
+.map-container {
+  height: 500px;
+  width: 100%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  z-index: 10;
+}

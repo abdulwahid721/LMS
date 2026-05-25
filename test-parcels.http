@@ -1,0 +1,18 @@
+### Create a parcel
+POST http://localhost:5000/api/parcels
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI1MWQ5OGJjLWVhNTItNGM4OS05ZGU4LTdiODFjZTVkM2RiYiIsImVtYWlsIjoic3lzYWRtaW5AZGR1LmVkdS5ldCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3Nzc1ODQ0MiwiZXhwIjoxNzc3ODQ0ODQyfQ.Pjmv_2_9-lDe_LX2lbxpQvCV6McoBX1YRsWMwUYJ9wk
+Content-Type: application/json
+
+{
+  "parcel_number": "DIR-00",
+  "owner_id": "13da4662-5dd8-46ea-8cb9-bbc1ddc2d174",
+  "location_address": "Kebele 01, Dire Dawa",
+  "area_sq_meters": 500.5,
+  "land_use_type": "residential",
+  "lease_start_date": "2025-01-01",
+  "lease_end_date": "2095-01-01",
+  "geom": {
+    "type": "Polygon",
+    "coordinates": [[[42.1, 9.6], [42.11, 9.6], [42.11, 9.61], [42.1, 9.61], [42.1, 9.6]]]
+  }
+}

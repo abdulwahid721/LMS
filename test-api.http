@@ -1,0 +1,10 @@
+### NOTE: THIS FILE HAS BEEN SPLIT UP ###
+# Because HTTP clients often struggle with large files and `###` delimiters,
+# I have split these requests into separate files to prevent the JSON parsing bugs.
+#
+# Please use the new files:
+# 1. test-auth.http (For login and registration)
+# 2. test-parcels.http (For creating and managing parcels)
+# 3. test-transactions.http (For transfers and audits)
+# 
+# This guarantees your client won't accidentally send the `###` headers in your JSON body!

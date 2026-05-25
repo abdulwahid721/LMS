@@ -1,0 +1,47 @@
+### Register a new citizen
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "full_name": "Dire Dawa Citizen",
+  "national_id": "DDC001",
+  "phone": "0911122334",
+  "email": "citizen@dire.com",
+  "password": "123456",
+  "role": "citizen"
+}
+
+### Login
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "citizen@dire.com",
+  "password": "123456"
+}
+
+### Get my profile
+GET http://localhost:5000/api/auth/me
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Register a new admin
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "full_name": "System Admin",
+  "national_id": "ADMIN002",
+  "phone": "0922222222",
+  "email": "sysadmin@ddu.edu.et",
+  "password": "admin123",
+  "role": "admin"
+}
+
+### Login as System Admin
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "sysadmin@ddu.edu.et",
+  "password": "admin123"
+}
